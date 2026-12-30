@@ -1,0 +1,530 @@
+[
+  {
+    "family": "wood",
+    "variant": 1,
+    "sourceStartSeconds": 0.5907,
+    "sourceEndSeconds": 0.9307
+  },
+  {
+    "family": "wood",
+    "variant": 2,
+    "sourceStartSeconds": 1.1195,
+    "sourceEndSeconds": 1.4595
+  },
+  {
+    "family": "wood",
+    "variant": 3,
+    "sourceStartSeconds": 1.6882,
+    "sourceEndSeconds": 2.0282
+  },
+  {
+    "family": "wood",
+    "variant": 4,
+    "sourceStartSeconds": 2.7358,
+    "sourceEndSeconds": 3.0758
+  },
+  {
+    "family": "grass",
+    "variant": 1,
+    "sourceStartSeconds": 7.2655,
+    "sourceEndSeconds": 7.6055
+  },
+  {
+    "family": "grass",
+    "variant": 2,
+    "sourceStartSeconds": 12.3739,
+    "sourceEndSeconds": 12.7139
+  },
+  {
+    "family": "grass",
+    "variant": 3,
+    "sourceStartSeconds": 13.3117,
+    "sourceEndSeconds": 13.6517
+  },
+  {
+    "family": "grass",
+    "variant": 4,
+    "sourceStartSeconds": 16.6043,
+    "sourceEndSeconds": 16.9443
+  },
+  {
+    "family": "stone",
+    "variant": 1,
+    "sourceStartSeconds": 5.1702,
+    "sourceEndSeconds": 5.5102
+  },
+  {
+    "family": "stone",
+    "variant": 2,
+    "sourceStartSeconds": 6.4374,
+    "sourceEndSeconds": 6.7774
+  },
+  {
+    "family": "stone",
+    "variant": 3,
+    "sourceStartSeconds": 7.6646,
+    "sourceEndSeconds": 8.0046
+  },
+  {
+    "family": "stone",
+    "variant": 4,
+    "sourceStartSeconds": 9.2011,
+    "sourceEndSeconds": 9.5411
+  },
+  {
+    "family": "water",
+    "variant": 1,
+    "sourceStartSeconds": 3.5739,
+    "sourceEndSeconds": 4.0139
+  },
+  {
+    "family": "water",
+    "variant": 2,
+    "sourceStartSeconds": 5.1403,
+    "sourceEndSeconds": 5.5803
+  },
+  {
+    "family": "water",
+    "variant": 3,
+    "sourceStartSeconds": 20.0664,
+    "sourceEndSeconds": 20.5064
+  },
+  {
+    "family": "water",
+    "variant": 4,
+    "sourceStartSeconds": 20.7249,
+    "sourceEndSeconds": 21.1649
+  },
+  {
+    "family": "gravel",
+    "variant": 1,
+    "sourceStartSeconds": 0.1018,
+    "sourceEndSeconds": 0.4418
+  },
+  {
+    "family": "gravel",
+    "variant": 2,
+    "sourceStartSeconds": 0.6306,
+    "sourceEndSeconds": 0.9706
+  },
+  {
+    "family": "gravel",
+    "variant": 3,
+    "sourceStartSeconds": 2.0972,
+    "sourceEndSeconds": 2.4372
+  },
+  {
+    "family": "gravel",
+    "variant": 4,
+    "sourceStartSeconds": 3.7934,
+    "sourceEndSeconds": 4.1334
+  },
+  {
+    "family": "slime",
+    "variant": 1,
+    "sourceStartSeconds": 0.2714,
+    "sourceEndSeconds": 0.7114
+  },
+  {
+    "family": "slime",
+    "variant": 2,
+    "sourceStartSeconds": 0.2714,
+    "sourceEndSeconds": 0.7114
+  },
+  {
+    "family": "slime",
+    "variant": 3,
+    "sourceStartSeconds": 0.2714,
+    "sourceEndSeconds": 0.7114
+  },
+  {
+    "family": "slime",
+    "variant": 4,
+    "sourceStartSeconds": 0.2714,
+    "sourceEndSeconds": 0.7114
+  },
+  {
+    "family": "armor",
+    "variant": 1,
+    "sourceStartSeconds": 8.2632,
+    "sourceEndSeconds": 8.7032
+  },
+  {
+    "family": "armor",
+    "variant": 2,
+    "sourceStartSeconds": 15.5467,
+    "sourceEndSeconds": 15.9867
+  },
+  {
+    "family": "armor",
+    "variant": 3,
+    "sourceStartSeconds": 16.0954,
+    "sourceEndSeconds": 16.5354
+  },
+  {
+    "family": "armor",
+    "variant": 4,
+    "sourceStartSeconds": 19.7671,
+    "sourceEndSeconds": 20.2071
+  },
+  {
+    "family": "bone",
+    "variant": 1,
+    "sourceStartSeconds": 0.9099,
+    "sourceEndSeconds": 1.2499
+  },
+  {
+    "family": "bone",
+    "variant": 2,
+    "sourceStartSeconds": 1.309,
+    "sourceEndSeconds": 1.649
+  },
+  {
+    "family": "bone",
+    "variant": 3,
+    "sourceStartSeconds": 2.5961,
+    "sourceEndSeconds": 2.9361
+  },
+  {
+    "family": "bone",
+    "variant": 4,
+    "sourceStartSeconds": 4.1925,
+    "sourceEndSeconds": 4.5325
+  },
+  {
+    "file": "wood-1.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.06814756280064448,
+    "sha256": "47ff738c55490571e3e52f0bb9ea63fb6f9c6d8776f0b4482ea6d1afe7cdd6f8"
+  },
+  {
+    "file": "wood-2.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.0678229397934951,
+    "sha256": "91d87e3344f9897b889af0beb3269188358962b9e4ced22577f5f25d3fa91646"
+  },
+  {
+    "file": "wood-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.06841304269481811,
+    "sha256": "a011cc6fc57daa2daeddb33d8597045ba0674e9b581ce11e8bb403df0564704b"
+  },
+  {
+    "file": "wood-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.0687071241396025,
+    "sha256": "d6749b41393d53ed6bcb083dc1eababde2dbfecf03c4a4343816415c58f0b8bd"
+  },
+  {
+    "file": "grass-1.wav",
+    "duration": 0.34,
+    "peak": 0.4573656286459559,
+    "rms": 0.09889355570874082,
+    "sha256": "33dd44f7bd2af028a96da8035298f97c46df87513426eb44d701e0173d346f8e"
+  },
+  {
+    "file": "grass-2.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.09149908760302032,
+    "sha256": "4cdd18b56d9dcb1a10df1ba7567d365a213b2676043f00fbd80efd10927090d5"
+  },
+  {
+    "file": "grass-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.028920476836659686,
+    "sha256": "326f2d96ff9ee333cf9501fe6e895a2e50613c0a4f5079338ec07674e008b942"
+  },
+  {
+    "file": "grass-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.014898704984537317,
+    "sha256": "5981a74e3ba547f1dabadb3e2a3fe9fc7066097db91a177c4f2083af7a6dc99d"
+  },
+  {
+    "file": "stone-1.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.04775133129291259,
+    "sha256": "8d654984e7de0389676efdab1f3acd034ab19aa6aa0aae085ce195b72621ef35"
+  },
+  {
+    "file": "stone-2.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.02483083230613929,
+    "sha256": "3959183f45d5420ca0c71ba2954d67818eebf8d6675445d74e5f2da797e3a2f3"
+  },
+  {
+    "file": "stone-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.030227974266545093,
+    "sha256": "5aa6bffbd7c70728b6115fe7620d2fd7d275e1593f437fbf4dfa98309af13ec9"
+  },
+  {
+    "file": "stone-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.02884068835276447,
+    "sha256": "cd6be9296fcfe7157227d118bb181732d960ce7464e42be6e705c5fe44c1401a"
+  },
+  {
+    "file": "water-1.wav",
+    "duration": 0.44,
+    "peak": 0.49999999999999994,
+    "rms": 0.026646961230328396,
+    "sha256": "2fd389466f2e53017d6a27585f5415fd267bc4a2f9f59b5300571c312c69063a"
+  },
+  {
+    "file": "water-2.wav",
+    "duration": 0.44,
+    "peak": 0.5,
+    "rms": 0.03372313514370842,
+    "sha256": "ee8ea3e6af2fc1d0db320740a8383458a6b4f97205165b93d7ce72903ee45678"
+  },
+  {
+    "file": "water-3.wav",
+    "duration": 0.44,
+    "peak": 0.5,
+    "rms": 0.037882814913320476,
+    "sha256": "f2570c259af4699a0ce7f1ef1a8cf847b21c4ca8f78a7973179ee4330bbcccaa"
+  },
+  {
+    "file": "water-4.wav",
+    "duration": 0.44,
+    "peak": 0.5,
+    "rms": 0.020140184788768157,
+    "sha256": "d59f95018377b10f478de1d24586552b34e050c613a0532bafc8648a524f5a65"
+  },
+  {
+    "file": "gravel-1.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.03639151818091597,
+    "sha256": "251ec819b4b5ddde1dbf107f1d5d71c8ee90e288f3ad39f2773a348d592ef9c6"
+  },
+  {
+    "file": "gravel-2.wav",
+    "duration": 0.34,
+    "peak": 0.49999999999999994,
+    "rms": 0.07429119953850143,
+    "sha256": "adfa462d1fe0306ecc69d6f18b4e5418567822ec7d7e37810edf28902f0610c0"
+  },
+  {
+    "file": "gravel-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.027815531447539083,
+    "sha256": "c7e50f087f4ee2172182f08c9e98cbf981ae1173ea3b80eada435edba9602fcc"
+  },
+  {
+    "file": "gravel-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.06893299512868434,
+    "sha256": "b8ae0e3c21c2ae97efd10c2e1fdc5bb30949d5de1f59814d4730e47fabc0a3e6"
+  },
+  {
+    "file": "slime-1.wav",
+    "duration": 0.4532426303854875,
+    "peak": 0.5,
+    "rms": 0.055683610370028766,
+    "sha256": "a7fe857281110ea98f08c8624e0953e997301ebf90356e457a7a50496f5689cc"
+  },
+  {
+    "file": "slime-2.wav",
+    "duration": 0.44,
+    "peak": 0.5,
+    "rms": 0.05578370890516706,
+    "sha256": "6127222b315ab027c7160adae77ec78b7250a3379e3d7c10b0ff26709e1c256d"
+  },
+  {
+    "file": "slime-3.wav",
+    "duration": 0.42680272108843537,
+    "peak": 0.5,
+    "rms": 0.05536213543525976,
+    "sha256": "34d9df1474abfacbbd32787b7a0feb26ac74c14c6eec5387162c7ac0b1624a9b"
+  },
+  {
+    "file": "slime-4.wav",
+    "duration": 0.4620408163265306,
+    "peak": 0.5,
+    "rms": 0.05577950081190916,
+    "sha256": "19fc3c0e7106e70725f30922ea811cc78c137a2d030e1c4c28964139571dcac5"
+  },
+  {
+    "file": "armor-1.wav",
+    "duration": 0.44,
+    "peak": 0.5,
+    "rms": 0.04352892133920761,
+    "sha256": "bdfe5dd390a2dbaac10693a3a055e625b8d761d7b33e958651b41418e1a2b5f1"
+  },
+  {
+    "file": "armor-2.wav",
+    "duration": 0.44,
+    "peak": 0.5,
+    "rms": 0.03703024161504123,
+    "sha256": "f2a4ba8acf4da98abaff474a2244205193a7108bd67a8fd4a31a7e8f270a0fa4"
+  },
+  {
+    "file": "armor-3.wav",
+    "duration": 0.44,
+    "peak": 0.5,
+    "rms": 0.02522597154752243,
+    "sha256": "8731a46a5e5cd8bdb1e2e1fe4a871f81dde20fd9ddccf42b61a582638494ed66"
+  },
+  {
+    "file": "armor-4.wav",
+    "duration": 0.44,
+    "peak": 0.5,
+    "rms": 0.04072058251006645,
+    "sha256": "8a9b913ee9e48e1d05123696459695c6b2e9f13e987e263c2fb67c10264af7c8"
+  },
+  {
+    "file": "bone-1.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.026630858706420114,
+    "sha256": "f1597a9e4ae474c5abb6e988f594d8f060e6219f3a0555e9ae31f4bde9b705ed"
+  },
+  {
+    "file": "bone-2.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.04993966599425712,
+    "sha256": "ae601819c4da809729530ef4c4010f7d83704046bc85fcd8764f99821ec7eced"
+  },
+  {
+    "file": "bone-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.022697543278404418,
+    "sha256": "e8eadda459deaeb16f750027dc7eaef972e3a73825c379808e9e2b4911ea6264"
+  },
+  {
+    "file": "bone-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.03351844601068358,
+    "sha256": "0a87a417640878624e711eef86a04d32d3051769a0796f51110ec301d432e488"
+  },
+  {
+    "file": "dirt-1.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.04194584977463898,
+    "sha256": "05a4a05b8b4df13e5c7313a20b39c1c61b9e8a196dadd7a6914a0e187c0f9ce6"
+  },
+  {
+    "file": "dirt-2.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.07279914073475338,
+    "sha256": "48caf920eff6f1c86d541e7a4c0c668ee983f64fa00f5a45dee99faf168199fc"
+  },
+  {
+    "file": "dirt-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.02737606779516822,
+    "sha256": "33d340d239199b2d8b015aa203f07252a1e1de74af6ed3b54a7180feb19fd797"
+  },
+  {
+    "file": "dirt-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.06769806151283161,
+    "sha256": "19140c5a33572ae262ff2d16351b8ab3b3f3567dd1b33a74899b0fea34f65f0e"
+  },
+  {
+    "file": "sand-1.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.04181091193830348,
+    "sha256": "fb2b60b753ff62bedfcd78988e8be0869014d1d6b13b343bddf33f96c31f4a5a"
+  },
+  {
+    "file": "sand-2.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.08163139757015851,
+    "sha256": "b7ec7aa0e7a74590cb3bedc846bfc452d69da016af60efb1f0c48b1a9bc57797"
+  },
+  {
+    "file": "sand-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.027917502752253485,
+    "sha256": "90c52ba7e732d316c2c397cc0c6a757afee32a8bacfdfe9dbbd5aa697ef32280"
+  },
+  {
+    "file": "sand-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.06259138933886305,
+    "sha256": "87b940875985fa8473b16027edcdd7bf4773ec58c5bf12819bd19378e52a38f8"
+  },
+  {
+    "file": "ice-1.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.04821451255306724,
+    "sha256": "f42b41f2318aea0caef51dc60c3507af4bfbb6854627673d775d3f6cc6203427"
+  },
+  {
+    "file": "ice-2.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.028748326245038824,
+    "sha256": "0855b11bc6176e15bc02aceab36acf7c654dc7c7516e2d680958df1a19263798"
+  },
+  {
+    "file": "ice-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.0309410156560332,
+    "sha256": "d2d72c24d52355996a7cc859ff4fa953b6629f1ffa06a8ba4c94fce1b049b09a"
+  },
+  {
+    "file": "ice-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.030661853459503847,
+    "sha256": "0bdd13998a78c0370578069b0dc3ab614c8515eb6e28d43f6d550a235c4126b0"
+  },
+  {
+    "file": "claw-1.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.025854835948333467,
+    "sha256": "c9c72153eb19516c268d67aa14e80ce737446e279d4a05c0c5bda597f6d17469"
+  },
+  {
+    "file": "claw-2.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.05235827642740073,
+    "sha256": "0fc15a86c277bcab2816cbba740138896842aaa461484581006d099693d5bee5"
+  },
+  {
+    "file": "claw-3.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.022958041498082584,
+    "sha256": "d5842baa55311e7d2840965fdf2758d3a7f095c86a7b552ae1875c1060aa5fec"
+  },
+  {
+    "file": "claw-4.wav",
+    "duration": 0.34,
+    "peak": 0.5,
+    "rms": 0.03249973121774192,
+    "sha256": "c8bee8eabe6f1da03e027571cdb995db8bdb5a06e8249644e3b1b5660e4ab2b4"
+  }
+]

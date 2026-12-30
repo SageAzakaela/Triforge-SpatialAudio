@@ -1,0 +1,40 @@
+SPATIAL AUDIO 0.5.0 - ASSET CREDITS
+
+Code: Azakaela Redfire, MIT (LICENSE.txt).
+Footstep recordings: Pixabay Content License, not MIT.
+https://pixabay.com/service/license-summary/
+https://pixabay.com/service/terms/
+
+Recordings downloaded December 30, 2026. Edited into mono one-shots: trimmed, filtered, level matched and faded. Some variants have small rate changes. Dirt and sand derive from gravel; ice from concrete; claws from the bone rattle. These files are included as part of this interactive game mod, not as a standalone sound library. Do not redistribute the samples as a stock sound pack.
+
+wood: Footsteps on Wood by DRAGON-STUDIO
+https://pixabay.com/sound-effects/film-special-effects-footsteps-on-wood-397989/
+License: Pixabay Content License
+
+grass: Grass Field Walking Sound by FeedTheStrayCats
+https://pixabay.com/sound-effects/nature-grass-field-walking-sound-354514/
+License: Pixabay Content License
+
+stone: Boot Footsteps on Concrete by ThomasMains
+https://pixabay.com/sound-effects/film-special-effects-boot-footsteps-on-concrete-657878/
+License: Pixabay Content License
+
+water: Walking fast in water by MorganFilm
+https://pixabay.com/sound-effects/nature-walking-fast-in-water-168151/
+License: Pixabay Content License
+
+gravel: Footsteps on Gravel - 2 by DRAGON-STUDIO
+https://pixabay.com/sound-effects/film-special-effects-footsteps-on-gravel-2-397986/
+License: Pixabay Content License
+
+slime: Goopy Slime 15 by floraphonic
+https://pixabay.com/sound-effects/film-special-effects-goopy-slime-15-219789/
+License: Pixabay Content License
+
+armor: armor by juryduty (Freesound), via freesound_community
+https://pixabay.com/sound-effects/film-special-effects-armor-6890/
+License: Pixabay Content License
+
+bone: Rattling Bones by spookymodem (Freesound), via freesound_community
+https://pixabay.com/sound-effects/film-special-effects-rattling-bones-105394/
+License: Pixabay Content License

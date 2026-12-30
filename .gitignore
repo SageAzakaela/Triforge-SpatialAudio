@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+work/
+dist/
+*.tfmod
+*.zip
+*.log
