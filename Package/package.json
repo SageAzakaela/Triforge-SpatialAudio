@@ -2,5 +2,5 @@
   "website": "https://github.com/SageAzakaela/Triforge-SpatialAudio",
   "license": "MIT (code); Pixabay Content License (sound effects)",
   "tags": ["audio", "immersion", "gameplay"],
-  "changes": "Adds 48 terrain and creature footstep variants: grass, gravel, water, wood, armor, bone and squelchy slimes. Movement-driven cadence, stereo distance cues, room reverb and configurable levels. Ports Juicy Mix to supported API 14.41 buses; existing game effects keep native pan. Optional Moonlit Voices ducking. No music or game assets included."
+  "changes": "Fixes Smooth music entrances fading the same song again when changing areas or rooms. Location changes preserve the music processor while clearing local effects and footsteps. Genuine track or music-pack file changes still trigger entrances. Includes 81 automated checks and paired disposable-profile runtime verification."
 }

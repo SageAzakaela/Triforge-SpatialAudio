@@ -7,7 +7,7 @@ public sealed class SpatialAudio : Mod
     public override string Id=>"SpatialAudio";
     public override string Name=>"Spatial Audio";
     public override string Author=>"Azakaela Redfire";
-    public override Version Version=>new(0,5,0);
+    public override Version Version=>new(0,5,1);
     public override string Website=>"https://github.com/SageAzakaela/Triforge-SpatialAudio";
     public override string Description=>"Terrain footsteps for Link, squelchy slimes, rattling skeletons and armored steps. New footsteps have Link-relative stereo and distance falloff; caves and halls add room reverb. Includes a gentler low-health warning, subtle cue echoes, music EQ and smooth entrances, with optional Moonlit Voices ducking. Uses API 14.41; no music or game assets included.";
     public override void LoadServer(ModServer server){}
@@ -70,7 +70,7 @@ public sealed class SpatialAudio : Mod
     void Update()
     {
         string place=footsteps.PlaceKey;
-        if(place!=lastPlace){lastPlace=place;audio.Reset();heartUntil=0;}
+        if(place!=lastPlace){lastPlace=place;audio.ResetPlace();heartUntil=0;}
         int choice=force!=0?force:Math.Clamp(ctx.Settings.Get("Space."+place,0),0,5);
         string name=Game.World.LoadedRoom is {} r?Game.World.Rooms[r].Name:Game.World.ModWorld?.Name??"";
         SpaceKind space=choice!=0?(SpaceKind)(choice-1):Game.World.LoadedRoom is {} room&&roomPresets.TryGetValue((int)room,out var set)?set:Acoustics.Classify(Game.World.IsIndoors,Game.World.ModWorld is {IsOutdoors:false},Game.World.CurrentDungeon!=null,name+" "+(Game.World.CurrentDungeon?.Name??""));

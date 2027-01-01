@@ -2,7 +2,7 @@
 
 Little sounds that make the world feel alive: soft grass steps, crunchy gravel, wooden floors, water splashes, armored clinks, rattling bones and squishy slime movement.
 
-**Version 0.5.0 · by Azakaela Redfire · TriForge API 14.41**
+**Version 0.5.1 · by Azakaela Redfire · TriForge API 14.41**
 
 ## What it does
 
@@ -51,9 +51,9 @@ This release uses supported public APIs only. It does not patch the game, replac
 
 All four processors need four free sound buses. If slots are occupied, affected processing remains unavailable; footsteps fall back to ordinary dry positional playback. The menus report availability and provide **Retry audio buses**. Mute/master-volume controls still belong to the game. Avoid stacking multiple EQ/insert mods on the same music feed: their additive corrections can interact.
 
-Music-pack choices and crossfade behavior remain with the game and the pack. Smooth entrances are not a true crossfade between two native chip tracks; native chip echo also remains untouched. Tempo detection is an estimate and can fall back or choose a half/double tempo. Music width applies to file-based music, preserving the chip's native stereo presentation. The heart warning shares an effect ID with dialogue confirmation, so filtering is gated to a recent low-health cue during normal gameplay.
+Music-pack choices and crossfade behavior remain with the game and the pack. Smooth entrances start when the track or music-pack file changes; moving between areas or rooms with the same song preserves its current entrance progress. Smooth entrances are not a true crossfade between two native chip tracks; native chip echo also remains untouched. Tempo detection is an estimate and can fall back or choose a half/double tempo. Music width applies to file-based music, preserving the chip's native stereo presentation. The heart warning shares an effect ID with dialogue confirmation, so filtering is gated to a recent low-health cue during normal gameplay.
 
-Tested with TriForge 1.12.0 / API 14.41, Moonlit Voices 1.12, Link Movement 1.1.2 and a local adaptive soundtrack pack. No music, voice clips, ROM, game graphics, saves or game binaries are included. Automated checks and a private in-game audio capture passed; long-session playtesting and headphone listening are still useful, especially on custom maps. See [VALIDATION.md](VALIDATION.md).
+The original 0.5.0 release was tested with TriForge 1.12.0 / API 14.41, Moonlit Voices 1.12, Link Movement 1.1.2 and a local adaptive soundtrack pack. No music, voice clips, ROM, game graphics, saves or game binaries are included. Automated checks and a private in-game audio capture passed; long-session playtesting and headphone listening are still useful, especially on custom maps. See [VALIDATION.md](VALIDATION.md).
 
 ## Build
 
@@ -62,7 +62,7 @@ Install the .NET 9 SDK and a compatible local TriForge build. Point `TriforgeDir
 ```powershell
 dotnet build src/SpatialAudio.csproj -c Release -p:TriforgeDir="C:\Games\TriForge"
 dotnet run --project tests/Tests.csproj -c Release -p:TriforgeDir="C:\Games\TriForge"
-& "C:\Games\TriForge\Triforge.exe" --pack src/bin/Release/net9.0 --pack-assets Package --pack-out SpatialAudio-0.5.0.tfmod
+& "C:\Games\TriForge\Triforge.exe" --pack src/bin/Release/net9.0 --pack-assets Package --pack-out SpatialAudio-0.5.1.tfmod
 ```
 
 Production references are not copied into the output. The optional `tests/runtime` probe is QA code: build/use it only in a disposable profile with Moonlit Voices. It moves actors and changes settings for repeatable checks; never install it in a playing profile. It is not in the release package.

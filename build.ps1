@@ -15,7 +15,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Checks failed' }
 New-Item -ItemType Directory -Path $Output -Force | Out-Null
 $build = Join-Path $PSScriptRoot 'src/bin/Release/net9.0'
 $assets = Join-Path $PSScriptRoot 'Package'
-$package = Join-Path ([IO.Path]::GetFullPath($Output)) 'SpatialAudio-0.5.0.tfmod'
+$package = Join-Path ([IO.Path]::GetFullPath($Output)) 'SpatialAudio-0.5.1.tfmod'
 $report = Join-Path ([IO.Path]::GetFullPath($Output)) 'pack-report.json'
 $arguments = @('--pack', ('"' + $build + '"'), '--pack-assets', ('"' + $assets + '"'), '--pack-out', ('"' + $package + '"'), '--pack-report', ('"' + $report + '"'))
 $process = Start-Process -FilePath (Join-Path $gameDir 'Triforge.exe') -ArgumentList $arguments -WindowStyle Hidden -PassThru -Wait

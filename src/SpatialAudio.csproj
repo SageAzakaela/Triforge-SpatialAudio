@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><TargetFramework>net9.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><GenerateDependencyFile>false</GenerateDependencyFile><DebugType>none</DebugType><Version>0.5.0</Version><NuGetAudit>false</NuGetAudit><TriforgeDir Condition="'$(TriforgeDir)'==''">D:\Games\TriForge</TriforgeDir></PropertyGroup>
+  <PropertyGroup><TargetFramework>net9.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><GenerateDependencyFile>false</GenerateDependencyFile><DebugType>none</DebugType><Version>0.5.1</Version><NuGetAudit>false</NuGetAudit><TriforgeDir Condition="'$(TriforgeDir)'==''">D:\Games\TriForge</TriforgeDir></PropertyGroup>
   <ItemGroup><Reference Include="Triforge.Api" HintPath="$(TriforgeDir)\Triforge.Api.dll" Private="false"/><Reference Include="Triforge.Presentation" HintPath="$(TriforgeDir)\Triforge.Presentation.dll" Private="false"/><Reference Include="MonoGame.Framework" HintPath="$(TriforgeDir)\MonoGame.Framework.dll" Private="false"/></ItemGroup>
   <ItemGroup>
     <Content Include="../Package/Content/**/*" Link="Content/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />

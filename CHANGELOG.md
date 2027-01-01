@@ -1,5 +1,11 @@
 # Changes
 
+## 0.5.1 — 2027-01-01
+
+- Fixed Smooth music entrances restarting when an area or room changes while the same song continues. Reported by pokecraft38; reset cause identified by BeardBot.
+- Location resets still clear room effects and old footsteps, while preserving music entrance progress, EQ, stereo, tempo and ducking. Full game resets retain their previous behavior.
+- Added 12 regression checks through the actual music insert processor, including genuine track changes, music-pack file change serials, mid-fade travel, disabled entrances and short fanfares.
+
 ## 0.5.0 — 2026-12-30
 
 - Added 48 licensed terrain and creature footstep variants, driven by actual grounded movement.

@@ -40,4 +40,5 @@ Check(!PublicAudio.LoopTrack(15)&&PublicAudio.LoopTrack(18),"music entrances exe
 var env=new MusicEnvelope();var s=new JuiceSettings(DialogueActive:true);float gain=1;for(int i=0;i<48000;i++)gain=env.Next(s,48000,0,0,false,120);Check(gain<.8f&&gain>.65f,"Moonlit voice lease dips music");
 string assets=Path.GetFullPath(Path.Combine(AppContext.BaseDirectory,"../../../../Package/Content/Footsteps"));
 if(Directory.Exists(assets)){var files=Directory.GetFiles(assets,"*.wav");Check(files.Length==48,"all 48 packaged samples exist");foreach(var file in files){var clip=PcmClip.Read(file);Check(clip.Samples.Length>0&&clip.Samples.All(float.IsFinite)&&clip.Samples.Max(Math.Abs)<=.501f,"valid bounded PCM "+Path.GetFileName(file));}}
+MusicEntranceTests.Run(Check);
 Console.WriteLine($"PASS {checks} checks");

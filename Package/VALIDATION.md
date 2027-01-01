@@ -1,4 +1,24 @@
-# Validation — Spatial Audio 0.5.0
+# Validation — Spatial Audio 0.5.1
+
+## Smooth music entrance fix — 2027-01-01
+
+The 0.5.0 reset path reproduced the reported failure in a new regression test through the real `PublicAudio.Music` insert processor: the first continuing-song block after a location reset did not match uninterrupted playback. The fixed implementation passes **81 checks** (the previous 69 plus 12 entrance/reset checks). The production build has zero warnings and errors.
+
+The fix uses `ResetPlace()` for location changes. This retains the music processor's entrance progress, EQ, stereo, tempo and ducking state while clearing location effects and pending footsteps. Full game reset, state-load and file-start events retain `Reset()` and reset music too. Existing track/file serial changes still trigger entrances; short fanfares and the disabled option keep their prior behavior.
+
+Paired hidden runtime tests used disposable profiles and a separate copy of the installed **TriForge 1.13.1 / API 14.42**. A synthetic steady diagnostic tone replaced soundtrack files. Both versions opened the music bus and processed nonzero input. Through an area-to-room entry and two room-to-room entries, track 18 and serial 6 stayed unchanged:
+
+| Boundary | 0.5.0 minimum entrance progress | 0.5.1 minimum entrance progress |
+|---|---:|---:|
+| Area 24 to room 260 | 0.020833 | 1.000000 |
+| Room 260 to room 259 | 0.020833 | 1.000000 |
+| Room 259 to room 18 | 0.020833 | 1.000000 |
+
+Each observation window processed 29,400 sample frames. Changing to track 2 advanced the serial to 7, restarted the entrance and reached full progress in both versions. These values measure the envelope's progress, not perceived loudness. Neither runtime mod log contained an error, exception or failed processor.
+
+The tests establish that the location reset path is connected correctly in the game, as well as preserving exact processor output in offline comparisons. They are not a human listening assessment. The report's replay and text attachments were named in the supplied report but were not provided as files; its exact **1.13.2 / API 14.44**, France/Randomizer setup and full companion-mod list have not been replayed. No playing profile or save was used or changed.
+
+## Historical 0.5.0 validation
 
 Checked December 30, 2026 on Windows with .NET 9 and TriForge API 14.41. The installed runtime reports **TriForge 1.12.0**. All gameplay checks used disposable profiles, with a locally supplied asset file; no playing save was used.
 

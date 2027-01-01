@@ -10,7 +10,7 @@ public sealed class PublicAudio
     readonly ToneFilter[] tone=new ToneFilter[2];readonly HeartFilter[] heartFilters=new HeartFilter[2];
     StereoImage stereo;readonly float[] dry=new float[32768],combined=new float[32768];
     readonly TempoDetector tempo=new();
-    int epoch,roomEpoch,musicEpoch,cueEpoch,heartEpoch;
+    int epoch,roomEpoch,musicResetEpoch,musicEpoch,cueEpoch,heartEpoch;
     float toneAmount,heartAmount;
     public AudioFrame Current=AudioFrame.Initial;
     public FoleyMixer Foley {get;}=new();
@@ -36,7 +36,10 @@ public sealed class PublicAudio
         if(!HeartAvailable){heart=Game.Sound.CreateBus(ctx,"Low-health warning insert");if(heart!=null){heart.SetEffect((SoundEffect)0x12b,1);heart.Process=Heart;}}
         ctx.Log($"Public audio API ready: footsteps/rooms={RoomAvailable}, music={MusicAvailable}, echoes={EchoAvailable}, heart={HeartAvailable}");
     }
-    public void Reset(){Interlocked.Increment(ref epoch);Foley.Reset();reverb.RequestReset();}
+    // Location changes clear local sounds without restarting a continuing song's
+    // entrance, EQ, stereo, tempo or ducking. Game resets still clear every bus.
+    public void ResetPlace(){Interlocked.Increment(ref epoch);Foley.Reset();reverb.RequestReset();}
+    public void Reset(){ResetPlace();Interlocked.Increment(ref musicResetEpoch);}
     void Room(SoundBusBlock block)
     {
         var f=Volatile.Read(ref Current);int count=block.Input.Length;
@@ -51,7 +54,8 @@ public sealed class PublicAudio
     void Music(SoundBusBlock block)
     {
         var f=Volatile.Read(ref Current);var s=f.Juice;
-        if(musicEpoch!=Volatile.Read(ref epoch)){Array.Clear(tone);stereo=default;envelope.Reset();tempo.Reset();toneAmount=0;musicEpoch=Volatile.Read(ref epoch);}
+        int resetEpoch=Volatile.Read(ref musicResetEpoch);
+        if(musicEpoch!=resetEpoch){Array.Clear(tone);stereo=default;envelope.Reset();tempo.Reset();toneAmount=0;musicEpoch=resetEpoch;}
         if(!f.MusicOn){tempo.Reset();return;}
         if(s.Enabled&&s.AutoTempo)tempo.Process(block.Input,block.SampleRate);else tempo.Reset();
         float dc=ToneFilter.Alpha(28,block.SampleRate),low=ToneFilter.Alpha(200,block.SampleRate),high=ToneFilter.Alpha(5800,block.SampleRate),alpha=1-MathF.Exp(-1/(block.SampleRate*.05f));
